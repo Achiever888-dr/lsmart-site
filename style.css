@@ -180,7 +180,7 @@ header nav a:hover {
    ========================================================= */
 
 #lang {
-  margin-left: auto;
+  margin-inline-start: auto;
 
   min-height: 42px;
 
@@ -296,7 +296,7 @@ main section p:last-child {
 
 main ul,
 main ol {
-  padding-left: 1.5rem;
+  padding-inline-start: 1.5rem;
 }
 
 main li {
@@ -394,7 +394,7 @@ body.info-page main {
 }
 
 body.info-page main > section {
-  text-align: left;
+  text-align: start;
 
   padding:
     2rem;
@@ -433,7 +433,7 @@ body.legal-page main {
     0
     4rem;
 
-  text-align: left;
+  text-align: start;
 
   line-height: 1.7;
 }
@@ -503,7 +503,7 @@ body.legal-page main ol {
     0
     1.25rem;
 
-  padding-left:
+  padding-inline-start:
     1.6rem;
 }
 
